@@ -1,4 +1,4 @@
-# Welcome to the webtech wiki!
+![webtech logo](./img/logo.jpg)
 
 **Webtech**  is a thriving project which provides insights into a website by identifying technologies implanted in it. 
 The goal is to help web-developes, web-app researchers and security analysts to identify the technologies used in a website using command line interface.
@@ -23,6 +23,8 @@ It can be also installed via setup.py in the repository's root directory.
 pip install -r requirements.txt
 python setup.py install --user
 ```
+
+> The latest version of webtech is 1.2.7
 
 ## Usage 
 
@@ -89,3 +91,8 @@ Options:
 All initiatives to enhance the the project are appreciated. Be it Feature-Addition, Bug-Reporting or any issue wihich you face and would voluntarily opt to solve for other users like you are solemnly welcomed.
 
 We recommend you to go through the [Contribution Guidelines](https://github.com/greyhatlinux/webtech/blob/master/CONTRIBUTING.md)  prior to making a PR.
+
+
+## Inspiration
+
+[Webtech](https://github.com/ShielderSec/webtech) by Shielder
