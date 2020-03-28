@@ -7,15 +7,20 @@ The web interface in currently under development and will soon be deployed with 
 
 It is supported on both Linux and Windows command line interface.
 
-Technical Insights : 
+## Technical Insights : 
 **Webetch** is based on BurpSuite. Burp Suite is a Java based Web Penetration Testing framework mostly used by web security professionals which helps them identify vulnerabilities and other security loopholes.
+
+It is wrttien in **Python** and effectively utileses the power of python libraies like  
+requests,colorama, beautifulsoup4, scrape.
 
 
 
 ## Installation
 Webtech is available on pip
 
-``` pip install webtech ```
+```
+pip install webtech 
+```
 
 It can be also installed via setup.py in the repository's root directory.
 
@@ -53,7 +58,9 @@ Download Jython 2.7.0 standalone and install it into Burp.
 
 In "Extender" > "Options" > "Python Environment":
 
-``` Select the Jython jar location ```
+``` 
+Select the Jython jar location 
+```
 
 Finally, in "Extender" > "Extension":
 
@@ -88,7 +95,7 @@ Options:
 ```
 
 ## Contribution
-All initiatives to enhance the the project are appreciated. Be it Feature-Addition, Bug-Reporting or any issue wihich you face and would voluntarily opt to solve for other users like you are solemnly welcomed.
+All initiatives to enhance the the project are appreciated. Be it Feature-Addition, Bug-Reporting or any issue which you faced and would voluntarily opt to solve for other users like you are solemnly welcomed.
 
 We recommend you to go through the [Contribution Guidelines](https://github.com/greyhatlinux/webtech/blob/master/CONTRIBUTING.md)  prior to making a PR.
 
