@@ -5,6 +5,13 @@ The goal is to help web-developes, web-app researchers and security analysts to 
 
 The web interface in currently under development and will soon be deployed with refined user interface and making it more friendly for non-tech users to get started with.
 
+It is supported on both Linux and Windows command line interface.
+
+Technical Insights : 
+**Webetch** is based on BurpSuite. Burp Suite is a Java based Web Penetration Testing framework mostly used by web security professionals which helps them identify vulnerabilities and other security loopholes.
+
+
+
 ## Installation
 Webtech is available on pip
 
@@ -16,10 +23,6 @@ It can be also installed via setup.py in the repository's root directory.
 pip install -r requirements.txt
 python setup.py install --user
 ```
-
-One can also use webtech as a python library in a project 
-
-``` import webtech```
 
 ## Usage 
 
@@ -42,6 +45,20 @@ try:
 except webtech.utils.ConnectionException:
   print("Connection error")
 
+```
+## Integrating webtech into Burp
+Download Jython 2.7.0 standalone and install it into Burp.
+
+In "Extender" > "Options" > "Python Environment":
+
+``` Select the Jython jar location ```
+
+Finally, in "Extender" > "Extension":
+
+```
+Click "Add"
+Select "py" or "Python" as extension format
+Select the Burp-WebTech.py file in this folder
 ```
 
 ## Help 
@@ -67,3 +84,8 @@ Options:
   --udb, --update-db    force update of remote db files
   --timeout=TIMEOUT     maximum timeout for scrape requests
 ```
+
+## Contribution
+All initiatives to enhance the the project are appreciated. Be it Feature-Addition, Bug-Reporting or any issue wihich you face and would voluntarily opt to solve for other users like you are solemnly welcomed.
+
+We recommend you to go through the [Contribution Guidelines](https://github.com/greyhatlinux/webtech/blob/master/CONTRIBUTING.md)  prior to making a PR.
