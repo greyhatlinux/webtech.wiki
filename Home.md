@@ -7,7 +7,7 @@ The web interface in currently under development and will soon be deployed with 
 
 It is supported on both Linux and Windows command line interface.
 
-## Technical Insights : 
+## <a name="tech"></a>Technical Insights : 
 **Webetch** is based on BurpSuite. Burp Suite is a Java based Web Penetration Testing framework mostly used by web security professionals which helps them identify vulnerabilities and other security loopholes.
 
 It is wrttien in **Python** and effectively utileses the power of python libraies like  
@@ -15,7 +15,7 @@ requests,colorama, beautifulsoup4, scrape.
 
 
 
-## Installation
+## <a name="install"></a>Installation
 Webtech is available on pip
 
 ```
@@ -31,7 +31,7 @@ python setup.py install --user
 
 > The latest version of webtech is 1.2.7
 
-## Usage 
+## <a name="usage"></a>Usage 
 
 Using it from CLI 
 ```
@@ -53,7 +53,7 @@ except webtech.utils.ConnectionException:
   print("Connection error")
 
 ```
-## Integrating webtech into Burp
+## <a name="burp"></a>Integrating webtech into Burp
 Download Jython 2.7.0 standalone and install it into Burp.
 
 In "Extender" > "Options" > "Python Environment":
@@ -70,7 +70,7 @@ Select "py" or "Python" as extension format
 Select the Burp-WebTech.py file in this folder
 ```
 
-## Help 
+## <a name="help"></a>Help 
 webetch has its manual for getting started 
 
 ```
@@ -94,12 +94,12 @@ Options:
   --timeout=TIMEOUT     maximum timeout for scrape requests
 ```
 
-## Contribution
+## <a name="contri"></a>Contribution
 All initiatives to enhance the the project are appreciated. Be it Feature-Addition, Bug-Reporting or any issue which you faced and would voluntarily opt to solve for other users like you are solemnly welcomed.
 
 We recommend you to go through the [Contribution Guidelines](https://github.com/greyhatlinux/webtech/blob/master/CONTRIBUTING.md)  prior to making a PR.
 
 
-## Inspiration
+## <a name="inspiration"></a>Inspiration
 
 [Webtech](https://github.com/ShielderSec/webtech) by Shielder
